@@ -1,3 +1,12 @@
+> You need to install a Java JRE first.
+
+Download for Windows [OpenJDK](https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.12%2B7/OpenJDK11U-jre_x64_windows_hotspot_11.0.12_7.msi)
+
+macOS [OpenJDK](https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.12%2B7/OpenJDK11U-jre_x64_mac_hotspot_11.0.12_7.pkg)
+
+Linux... Just install it.
+
+
 # Windows
 
 1. Download the latest Runelite BYCSYP **.zip** file
